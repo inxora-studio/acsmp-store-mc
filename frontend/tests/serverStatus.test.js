@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { fetchServerStatus } from '../src/lib/serverStatus.js';
 
-const primary = 'https://api.mcsrvstat.us/3/amazingcraft.org';
-const fallback = 'https://api.mcstatus.io/v2/status/java/amazingcraft.org';
+const primary = 'https://api.mcsrvstat.us/3/amazingcraft.id';
+const fallback = 'https://api.mcstatus.io/v2/status/java/amazingcraft.id';
 const online = { online: true, players: { online: 37, max: 200 }, motd: { clean: ['Amazing Craft'] } };
 const response = data => ({ ok: true, json: async () => data });
 

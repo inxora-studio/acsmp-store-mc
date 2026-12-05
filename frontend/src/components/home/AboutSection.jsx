@@ -13,7 +13,7 @@ import {
   Target
 } from "lucide-react";
 
-const SERVER_IP = 'amazingcraft.org';
+const SERVER_IP = 'amazingcraft.id';
 const SERVER_PORT = 19132;
 
 const AboutSection = () => {
