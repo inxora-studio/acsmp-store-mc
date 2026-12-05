@@ -1,4 +1,4 @@
-export const SERVER_IP = 'amazingcraft.org';
+export const SERVER_IP = 'amazingcraft.id';
 export const SERVER_PORT = 19132;
 export const STATUS_REFRESH_INTERVAL = 30000;
 

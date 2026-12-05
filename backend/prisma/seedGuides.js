@@ -34,7 +34,7 @@ const guides = [
   <li>Isi detail berikut:
     <ul>
       <li><strong>Server Name:</strong> AmazingCraft</li>
-      <li><strong>Server Address:</strong> amazingcraft.org</li>
+      <li><strong>Server Address:</strong> amazingcraft.id</li>
       <li><strong>Port:</strong> 19132</li>
     </ul>
   </li>
@@ -70,7 +70,7 @@ const guides = [
 
 <h3>Langkah 1 — Login ke Webstore</h3>
 <ol>
-  <li>Buka <strong>store.amazingcraft.org</strong></li>
+  <li>Buka <strong>store.amazingcraft.id</strong></li>
   <li>Klik tombol <strong>Login</strong> di pojok kanan atas</li>
   <li>Masukkan <strong>username Minecraft</strong> kamu (bukan email)</li>
   <li>Pilih <strong>server</strong> yang kamu mainkan (RPG / MIX / Skyblock)</li>
