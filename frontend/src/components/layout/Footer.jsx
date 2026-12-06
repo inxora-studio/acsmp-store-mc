@@ -16,7 +16,10 @@ import {
   Package,
   ExternalLink,
   Vote,
-  CreditCard
+  CreditCard,
+  Info,
+  FileText,
+  ShieldCheck
 } from "lucide-react";
 import axios from "axios";
 
@@ -51,6 +54,9 @@ const Footer = () => {
 
   const quickLinksCol2 = [
     { name: "Track Order", path: "/track", icon: Package },
+    { name: "Tentang Kami", path: "/about", icon: Info },
+    { name: "Syarat & Ketentuan", path: "/terms", icon: FileText },
+    { name: "Kebijakan Privasi", path: "/privacy", icon: ShieldCheck },
   ];
 
   // Dynamic social links based on settings

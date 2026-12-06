@@ -41,6 +41,9 @@ const DigitalProductsPageAdmin = lazy(() => import("./pages/admin/DigitalProduct
 const LinktreePage = lazy(() => import("./pages/LinktreePage"));
 const SkinPage = lazy(() => import("./pages/SkinPage"));
 const LeaderboardPage = lazy(() => import("./pages/LeaderboardPage"));
+const AboutPage = lazy(() => import("./pages/AboutPage"));
+const TermsPage = lazy(() => import("./pages/TermsPage"));
+const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
 
 // Public Pages
 
@@ -130,7 +133,10 @@ function App() {
           <Route path="guides/:slug" element={<GuideDetailPage />} />
           <Route path="track" element={<TrackOrderPage />} />
           <Route path="leaderboard" element={<LeaderboardPage />} />
-          
+          <Route path="about" element={<AboutPage />} />
+          <Route path="terms" element={<TermsPage />} />
+          <Route path="privacy" element={<PrivacyPage />} />
+
           {/* User Protected Routes */}
           <Route path="shop" element={<UserRoute><ShopPage /></UserRoute>} />
           <Route path="cart" element={<UserRoute><CartPage /></UserRoute>} />
